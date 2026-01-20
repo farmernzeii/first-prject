@@ -1,0 +1,32 @@
+# if player wants to play
+import random
+
+play = True
+while play:
+    first = (input ('you wanna play rock paper scissors yes or no: '))
+    if first == 'no':
+        print("goodbye")
+        play = False
+    # random picker for computer
+    else:
+        choices = ['rock', 'paper', 'scissors']
+        computer = random.choice(choices)
+        user = input('enter rock, paper or scissors: ').lower()
+        print('computer chose:', computer)
+        
+        # determine winner
+        if user == computer:
+            print ('its a tie')
+        elif (user == 'rock' and computer == 'scissors') \
+        or (user == 'paper' and computer == 'rock') \
+        or (user == 'scissors' and computer == 'paper'):
+            print ('you win')
+        else:
+            print ('you lose')      
+        # repeat
+        second = input('do you wanna play again yes or no: ')
+        if second == 'no':
+            play = False
+
+
+        
